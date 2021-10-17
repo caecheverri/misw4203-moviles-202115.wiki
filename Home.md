@@ -27,5 +27,4 @@
   * Planning (con la respectiva evidencia en video) 
   * Weekly. 
   * Retrospectiva (con la respectiva evidencia de su realización)
-* Realizar entrega cada fin de semana (Domingo) por sprint
-* Solicitar retroalimentación cada (Domingo)
+* Realizar las entregas parciales por sprint con el objetivo de recibir retroalimentación
