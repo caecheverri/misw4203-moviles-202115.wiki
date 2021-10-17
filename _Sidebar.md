@@ -1,5 +1,5 @@
 **Wiki**
-* [Home](https://github.com/caecheverri01/misw4203-moviles-2021-15/wiki)
+* [Home](https://github.com/caecheverri/-misw4203-moviles-202115/wiki)
 
 **Contenido**
 * [Requisitos](https://github.com/caecheverri/-misw4203-moviles-202115/wiki/Requerimientos)
