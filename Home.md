@@ -25,6 +25,6 @@
 * Ágil
   * Revisión del tablero en JIRA en cada reunión para identificar el avance de las tareas.  
   * Planning (con la respectiva evidencia en video) 
-  * Weekly. 
-  * Retrospectiva (con la respectiva evidencia de su realización)
+  * Weekly meeting. 
+  * Retrospective (con la respectiva evidencia de su realización)
 * Realizar las entregas parciales por sprint con el objetivo de recibir retroalimentación
