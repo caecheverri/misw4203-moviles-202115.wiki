@@ -15,4 +15,4 @@ La estimación de las historias de usuario se realiza usando planning poker con 
 ## Wireframe
 Contiene el prototipo digital wireframe navegable con la UI del producto
 
-[Proyecto wireframes]
+[Proyecto wireframes](https://github.com/caecheverri01/misw4203-moviles-2021-15/wiki/Requerimientos#wireframe)
