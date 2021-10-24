@@ -15,4 +15,5 @@ La estimación de las historias de usuario se realiza usando planning poker con 
 ## Wireframe
 Contiene el prototipo digital wireframe navegable con la UI del producto
 
-[Proyecto wireframes](https://pr.to/P7396B/)
+[Proyecto wireframes navegable](https://pr.to/P7396B/)
+[PDF prototip](https://drive.google.com/file/d/1HrUG94vQUqZJdJEfggrz8WdfLDYwyRP1/view?usp=sharing)
