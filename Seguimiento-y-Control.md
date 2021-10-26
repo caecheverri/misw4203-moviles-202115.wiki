@@ -7,7 +7,7 @@
 [Retrospectiva](https://miro.com/app/board/o9J_lx5IPLU=/)
 ## Sprint 1
 
-[Reunión semanal uno](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_echeverrid_uniandes_edu_co/EaifuRDUfUhBsmf_i4PJ1vABswFVGjc7zM-dHpgXtmlXpw?e=KkTEZN)
+[Reunión semanal uno](https://uniandes-my.sharepoint.com/:v:/r/personal/ca_echeverrid_uniandes_edu_co/Documents/Grabaciones/Llamada%20con%20Fabian%20y%202%20m%C3%A1s-20211025_200942-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=BSiNnf)
 
 ## Sprint 2
 
