@@ -7,7 +7,7 @@
 [Retrospectiva](https://miro.com/app/board/o9J_lx5IPLU=/)
 ## Sprint 1
 
-[Weekly Meeting]
+[Reunión semanal uno](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_echeverrid_uniandes_edu_co/EaifuRDUfUhBsmf_i4PJ1vABswFVGjc7zM-dHpgXtmlXpw?e=KkTEZN)
 
 ## Sprint 2
 
