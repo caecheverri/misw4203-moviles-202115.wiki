@@ -15,4 +15,4 @@
 ## Diagrama de Clases
 >Se toma como ejemplo la funcionalidad de mostrar el listado de álbumes para describir las clases principales requeridas para implementar la solución. 
 
-![clases](https://i.ibb.co/qMxHmKY/clases.jpg)
+![clases](https://i.ibb.co/Y3vSYMV/clases.jpg)
