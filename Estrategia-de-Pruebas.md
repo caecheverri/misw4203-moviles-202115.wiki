@@ -1,1 +1,1 @@
-[Documento](https://uniandes-my.sharepoint.com/:b:/r/personal/w_sanchezp_uniandes_edu_co/Documents/Estrategia%20de%20Pruebas.pdf?csf=1&web=1&e=i1o3vb)
+[Documento](https://uniandes-my.sharepoint.com/:w:/r/personal/w_sanchezp_uniandes_edu_co/Documents/Estrategia%20de%20Pruebas.docx?d=w08d48cfa1ae24e31b8a9119e2e26fce3&csf=1&web=1&e=PR1wlk)
