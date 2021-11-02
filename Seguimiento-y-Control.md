@@ -9,6 +9,8 @@
 
 [Reunión semanal uno](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_echeverrid_uniandes_edu_co/EaifuRDUfUhBsmf_i4PJ1vABswFVGjc7zM-dHpgXtmlXpw?e=d6W2lr)
 
+[Reunión semanal dos](https://github.com/caecheverri/misw4203-moviles-202115/wiki/Reuni%C3%B3n-semanal-dos)
+
 ## Sprint 2
 
 [Weekly Meeting]
