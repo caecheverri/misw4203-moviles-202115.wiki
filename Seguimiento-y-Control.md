@@ -7,7 +7,7 @@
 [Retrospectiva](https://miro.com/app/board/o9J_lx5IPLU=/)
 ## Sprint 1
 
-[Reunión semanal uno](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_echeverrid_uniandes_edu_co/EaifuRDUfUhBsmf_i4PJ1vABswFVGjc7zM-dHpgXtmlXpw?e=d6W2lr)
+[Reunión semanal uno](https://drive.google.com/file/d/1kJbAt30aKPTlzFivc6rHpHKqnjkosMpR/view?usp=sharing)
 
 [Reunión semanal dos](https://github.com/caecheverri/misw4203-moviles-202115/wiki/Reuni%C3%B3n-semanal-dos)
 
