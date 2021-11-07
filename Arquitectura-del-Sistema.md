@@ -15,11 +15,19 @@
 
 ## Diagrama de paquetes
 
-![paquetes](https://i.ibb.co/8DKK04s/paquetes.jpg)
+![paquetes](https://i.ibb.co/5LrvvC1/paquetes.jpg)
+
+>Los paquetes definidos agrupan las clases que implementan patrones de diseño o elementos del estilo de arquitectura MVVM
+
+* **adapters:** Clases que adaptan los datos usados al gestionar listas de elementos en la GUI
+* **fragments:** Clases usadas para reutilizar un Activity de la aplicación
+* **viewmodels:** Clases que implementan los conectores de la capa view con la capa model, usando el patrón de diseño Observer
+* **repositories:** Clases que implementan el patrón de diseño Repository en la capa model, su finalidad es exponer las funcionalidades responsables de persistir información e integrarse con recursos externos.
+* **servicesadapters:** Clases que implementan el patrón ServiceAdpater, el cual centraliza la lógica de integración con recursos externos que pueden ser consumidos por red, bluetooth, etc. Para el caso de la aplicación, se consume el API REST de los servicios.
 
 ## Diagrama de Clases
 ### Funcionalidad Álbumes
-![clases_album](https://i.ibb.co/XFy7pyf/clases-album.jpg)
+![clases_album](https://i.ibb.co/qkTpmGb/clases-album.jpg)
 
 ### Funcionalidad Artistas
-![clases_artistas](https://i.ibb.co/xMBsmXg/clases-artista.jpg)
+![clases_artistas](https://i.ibb.co/TK248n6/clases-artista.jpg)
