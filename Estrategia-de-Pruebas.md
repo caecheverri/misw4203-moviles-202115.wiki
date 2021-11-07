@@ -2,3 +2,7 @@
 
 - [Evidencias y Casos de Prueba Estrategia Manual](https://docs.google.com/spreadsheets/d/1FLIJV6Mxlc9cUUGmubXWew0JH0McA6VG/edit?usp=sharing&ouid=117668792914074669486&rtpof=true&sd=true)
 
+> Por favor tener encuenta que para ver el reporte de la herramienta Espresso, este se encuentra alojado en el proyecto por tal motivo, sugerimos que clone el proyecto y asi mismo pueda evidenciar la pagina html que contiene las estadisticas correspondientes a las pruebas. Si tiene alguna inquietud puede observar el archivo README para conocer como llevar a cabo la tarea.
+
+- [Evidencias y Casos de Prueba Estrategia Automatizada](https://github.com/caecheverri/misw4203-moviles-202115/tree/main/resultados_pruebas)
+
