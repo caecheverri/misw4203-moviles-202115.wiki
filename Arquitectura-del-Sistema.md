@@ -27,7 +27,7 @@
 
 ## Diagrama de Clases
 ### Funcionalidad Álbumes
-![clases_album](https://i.ibb.co/qkTpmGb/clases-album.jpg)
+![clases_album](https://i.ibb.co/VY1YLYH/clases-album.jpg)
 
 ### Funcionalidad Artistas
-![clases_artistas](https://i.ibb.co/TK248n6/clases-artista.jpg)
+![clases_artistas](https://i.ibb.co/MPSjHqf/clases-artista.jpg)
