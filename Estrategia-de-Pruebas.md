@@ -1,2 +1,4 @@
-[Documento](https://uniandes-my.sharepoint.com/:w:/r/personal/w_sanchezp_uniandes_edu_co/Documents/Estrategia%20de%20Pruebas.docx?d=w08d48cfa1ae24e31b8a9119e2e26fce3&csf=1&web=1&e=PR1wlk)
+- [Documento Estrategia](https://uniandes-my.sharepoint.com/:w:/r/personal/w_sanchezp_uniandes_edu_co/Documents/Estrategia%20de%20Pruebas.docx?d=w08d48cfa1ae24e31b8a9119e2e26fce3&csf=1&web=1&e=PR1wlk)
+
+- [Evidencias y Casos de Prueba Estrategia Manual](https://docs.google.com/spreadsheets/d/1FLIJV6Mxlc9cUUGmubXWew0JH0McA6VG/edit?usp=sharing&ouid=117668792914074669486&rtpof=true&sd=true)
 
