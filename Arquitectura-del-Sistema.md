@@ -5,15 +5,13 @@
 ![contexto](https://i.ibb.co/k2KSFbz/contexto.jpg)
 
 ## Modelo de Componentes
->El diagrama describe los componentes de la aplicación necesarios para implementar las historias relacionadas en el sprint 1
-
 ![componentes](https://i.ibb.co/bbSsn9c/componentes.jpg)
 
-* **Views:** Contiene las vistas que implementan las GUI de la aplicación por medio de las clases Activity y Fragments
-* **ViewModels:** Contiene las clases que conectan los modelos con las vistas a través de peticiones síncronas e implementaciones del patrón observador
-* **Models:** En el modelo se encuentran componentes que implementan lógica de negocio, persistencia, integración, etc.
-  * **Repository:** Tiene como responsabilidad exponer los servicio del modelo e implementar la lógica de negocio
-  * **ServiceAdapters:** Encapsula la lógica de integración con los servicios del API
+>Los componentes identificados separan la aplicación en las tres capas propuestas por el estilo de arquitectura MVVM, de acuerdo a las siguientes responsabilidades por componente
+
+* **Views:** Contiene los elementos que implementan las GUI de la aplicación como vistas, reglas de navegación, adaptadores de datos, etc
+* **ViewModels:** Contiene las clases que conectan los modelos con las vistas a través del patrón observador
+* **Models:** Contiene elementos que implementan lógica de negocio, persistencia, integración con recursos externos, además del modelo de datos de la aplicación.
 
 ## Diagrama de paquetes
 
