@@ -33,4 +33,4 @@
 ![clases_artistas](https://i.ibb.co/MPSjHqf/clases-artista.jpg)
 
 ### Funcionalidad Coleccionistas
-![clases_coleccionistas](<a href="https://ibb.co/ZW0mMbM"><img src="https://i.ibb.co/Qr4dKxK/Coleccionista-drawio.png" alt="Coleccionista-drawio" border="0"></a>)
+![clases_coleccionistas](https://ibb.co/PFcv6CF/clases-coleccionistas.png)
