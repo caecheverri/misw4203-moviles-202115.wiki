@@ -13,7 +13,7 @@
 
 [Retrospectiva](https://miro.com/app/board/o9J_lx5IPLU=/)
 
-[Burndown chart](https://i.ibb.co/MnNkMrD/burndown-sp1.jpg)
+![Burndown chart](https://i.ibb.co/MnNkMrD/burndown-sp1.jpg)
 
 ## Sprint 2
 
