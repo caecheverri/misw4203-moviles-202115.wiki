@@ -13,6 +13,8 @@
 
 [Retrospectiva](https://miro.com/app/board/o9J_lx5IPLU=/)
 
+[Burndown chart](https://i.ibb.co/MnNkMrD/burndown-sp1.jpg)
+
 ## Sprint 2
 
 [Reunión semanal uno](https://github.com/caecheverri/misw4203-moviles-202115/wiki/Reuni%C3%B3n-Semanal-Uno)
