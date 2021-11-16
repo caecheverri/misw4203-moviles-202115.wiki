@@ -22,7 +22,7 @@
 
 [Reunión semanal uno](https://github.com/caecheverri/misw4203-moviles-202115/wiki/Reuni%C3%B3n-Semanal-Uno)
 
-[Reunión semanal dos]
+[Reunión semanal dos](https://github.com/caecheverri/misw4203-moviles-202115/wiki/Reuni%C3%B3n-Semanal-2)
 
 ## Sprint 3
 
