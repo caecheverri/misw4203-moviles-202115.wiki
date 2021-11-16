@@ -13,7 +13,7 @@
 
 [Retrospectiva](https://miro.com/app/board/o9J_lx5IPLU=/)
 
-### Burndow Chart
+### Burndown Chart
 > La gráfica muestra que durante la primera semana no hubo avance en el desarrollo de las HU, debido a que fue dedicada a la revisión de tutoriales, diseño y organización del proyecto para cumplir con la arquitectura MVVM. Superada está etapa se pudo terminar las historias de usuario de forma satisfactoria, antes de la fecha limite definida como finalización del sprint.
 
 ![Burndown chart](https://i.ibb.co/MnNkMrD/burndown-sp1.jpg)
