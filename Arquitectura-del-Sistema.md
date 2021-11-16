@@ -30,7 +30,7 @@
 ![clases_album](https://i.ibb.co/VY1YLYH/clases-album.jpg)
 
 ### Funcionalidad Artistas
-![clases_artistas](https://i.ibb.co/MPSjHqf/clases-artista.jpg)
+![clases_artistas](https://i.ibb.co/Jmcf4bD/clases-artista.jpg)
 
 ### Funcionalidad Coleccionistas
 ![clases_coleccionistas](https://i.ibb.co/4sWvPw4/clases-coleccionista.jpg)
