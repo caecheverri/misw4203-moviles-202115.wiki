@@ -7,3 +7,5 @@
 - [Evidencias y Casos de Prueba Estrategia Manual](https://docs.google.com/spreadsheets/d/1FLIJV6Mxlc9cUUGmubXWew0JH0McA6VG/edit?usp=sharing&ouid=117668792914074669486&rtpof=true&sd=true)
 
 - [Optimizaciones](https://docs.google.com/document/d/1ETEoyLlmNTKTikJYG43HOThaAGRC0e30E9TUWUhQt0E/edit?usp=sharing)
+
+- [Pruebas de Perfilamiento y Desempeño](https://drive.google.com/file/d/1IRiDwZePZHNRMaQaH7Yj1cWni6U-ZyBm/view?usp=sharing)
