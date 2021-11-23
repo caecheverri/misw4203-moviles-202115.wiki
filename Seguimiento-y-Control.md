@@ -24,6 +24,11 @@
 
 [Reunión semanal dos](https://github.com/caecheverri/misw4203-moviles-202115/wiki/Reuni%C3%B3n-Semanal-2)
 
+### Burndown Chart
+> La tendencia en el avance del desarrollo hasta las dos primeras historias de usuario, apuntaba a finalizar antes de la fecha limite de entrega. Debido a inconvenientes laborales, la tercera historia presento un retraso y fue finalizada el último día del sprint.
+
+![Burndown chart2](https://i.ibb.co/dcvypKC/burndown-sp2.jpg)
+
 ## Sprint 3
 
 [Weekly Meeting]
