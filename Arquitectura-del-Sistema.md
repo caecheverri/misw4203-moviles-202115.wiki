@@ -34,3 +34,6 @@
 
 ### Funcionalidad Coleccionistas
 ![clases_coleccionistas](https://i.ibb.co/4sWvPw4/clases-coleccionista.jpg)
+
+### Funcionalidad Detalle Album
+![clases_canciones](https://ibb.co/X8XsYx3/CancionDiagrama.jpg)
