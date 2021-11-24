@@ -31,4 +31,4 @@
 
 ## Sprint 3
 
-[Weekly Meeting]
+[Reunión semanal uno]()
