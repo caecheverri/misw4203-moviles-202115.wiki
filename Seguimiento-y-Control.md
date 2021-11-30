@@ -34,3 +34,5 @@
 ## Sprint 3
 
 [Reunión semanal uno](https://github.com/caecheverri/misw4203-moviles-202115/wiki/Acta-Reuni%C3%B3n-Semana-1-Sprint-3)
+
+[Reunión semanal dos](https://github.com/caecheverri/misw4203-moviles-202115/wiki/Reuni%C3%B3n-Semana-2-Sprint-3)
