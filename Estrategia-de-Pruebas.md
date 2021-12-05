@@ -8,6 +8,8 @@
 
 - [Optimizaciones](https://docs.google.com/document/d/1ETEoyLlmNTKTikJYG43HOThaAGRC0e30E9TUWUhQt0E/edit?usp=sharing)
 
+- [Pruebas de Reconocimiento](https://docs.google.com/document/d/1GOMXiMwokoESD4TR_oTjajAW7l9wcHi7qnSBavJMWS0/edit?usp=sharing)
+
 - [Pruebas de Accesibilidad](https://docs.google.com/document/d/1-yQTrdKJ3y7E7zN3tHaI-83XUaq58r0h9DwHxBolHKY/edit?usp=sharing)
 
 - [Pruebas de Perfilamiento y Desempeño](https://drive.google.com/file/d/1IRiDwZePZHNRMaQaH7Yj1cWni6U-ZyBm/view?usp=sharing)
